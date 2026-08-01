@@ -27,7 +27,11 @@ Per Hub guidelines, also notify **Tanina Obasi** and **Mahdi Ghodsi** by email w
 | Sphinx TOC update | [`docs/sphinx/_toc.yml.in`](docs/sphinx/_toc.yml.in) |
 | Companion scripts (separate public repo) | https://github.com/GoldenGrapeGentleman/pokemon-showdown-agent-scripts |
 
-## Merge into `ROCm/gpuaidev-internal`
+## Target repository
+
+Official merge target: [`AMD-ROCm-Internal/gpuaidev-internal`](https://github.com/AMD-ROCm-Internal/gpuaidev-internal)
+
+## Merge into `gpuaidev-internal`
 
 1. Branch: `tutorial/pokemon-showdown-agent-unsloth`
 2. Add notebook → `docs/notebooks/fine_tune/pokemon_llm_agent_unsloth_rocm.ipynb`
@@ -43,5 +47,6 @@ Per Hub guidelines, also notify **Tanina Obasi** and **Mahdi Ghodsi** by email w
 
 ## Tested environment
 
-- Docker: `goldengrapegentleman/unsloth-rocm:2026.1.4-rocm7.1`
-- GPU: AMD Instinct MI300 (ROCm 7.1)
+- Docker: [`goldengrapegentleman/unsloth-rocm:2026.1.4-rocm7.1`](https://hub.docker.com/r/goldengrapegentleman/unsloth-rocm) — includes Node.js 22, poke-env, JupyterLab, ipywidgets, ihighlight
+- GPU: AMD Instinct MI300X (ROCm 7.1)
+- Companion scripts: [`pokemon-showdown-agent-scripts`](https://github.com/GoldenGrapeGentleman/pokemon-showdown-agent-scripts) (Step 0 clone)

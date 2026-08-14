@@ -65,8 +65,6 @@ subtrees:
       title: GRPO with slime
     - file: notebooks/fine_tune/battle_game_llm_agent_unsloth_rocm.ipynb
       title: Battle game LLM agent with Unsloth on ROCm
-    - file: notebooks/fine_tune/battle_game_llm_agent_unsloth_rocm_backup.ipynb
-      title: Battle game LLM agent (replay-only backup)
 
   - caption: Pretraining tutorials
     entries:

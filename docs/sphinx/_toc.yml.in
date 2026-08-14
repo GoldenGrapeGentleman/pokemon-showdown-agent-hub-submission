@@ -63,7 +63,7 @@ subtrees:
       title: GRPO with Unsloth
     - file: notebooks/fine_tune/slime_qwen3_4B_GRPO.ipynb
       title: GRPO with slime
-    - file: notebooks/fine_tune/pokemon_llm_agent_unsloth_rocm.ipynb
+    - file: notebooks/fine_tune/battle_game_llm_agent_unsloth_rocm.ipynb
       title: Battle game LLM agent with Unsloth on ROCm
 
   - caption: Pretraining tutorials
